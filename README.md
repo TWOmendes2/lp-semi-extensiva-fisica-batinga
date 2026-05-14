@@ -175,14 +175,6 @@ Para adaptar este projeto para outra campanha, é possível alterar:
 
 ---
 
-## Observações
-
-Este projeto não utiliza backend próprio e não possui chaves de API no código. Os botões de compra e contato utilizam links externos.
-
-Caso seja necessário adicionar formulário, automações ou integrações com CRM, recomenda-se proteger chaves sensíveis em um backend ou função serverless.
-
----
-
 ## Status
 
 Projeto estruturado e pronto para publicação, com arquivos separados e organização adequada para repositório no GitHub.
