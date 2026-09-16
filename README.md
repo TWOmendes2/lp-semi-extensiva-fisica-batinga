@@ -178,3 +178,8 @@ Para adaptar este projeto para outra campanha, é possível alterar:
 ## Status
 
 Projeto estruturado e pronto para publicação, com arquivos separados e organização adequada para repositório no GitHub.
+
+
+## Arquitetura de aquisição e CRM
+
+Consulte o [case técnico MarTech](docs/MARTECH-ARCHITECTURE.md): evidência atual, contrato de UTMs, pipeline proposto, segurança, métricas e critérios de homologação. Resultados de conversão não foram medidos nesta revisão.
